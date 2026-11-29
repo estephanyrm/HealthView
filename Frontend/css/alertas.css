@@ -1,26 +1,5 @@
-/* Estilos específicos para el módulo de Alertas */
-
-.seccion-cabecera {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  margin-bottom: 20px;
-  gap: 16px;
-}
-
-.titulo-modulo {
-  font-size: 22px;
-  font-weight: 800;
-  color: var(--ink);
-  letter-spacing: -0.3px;
-  margin-bottom: 4px;
-}
-
-.descripcion-modulo {
-  font-size: 14px;
-  color: var(--muted);
-  max-width: 800px;
-}
+/* Estilos específicos para el módulo de Alertas
+   (el encabezado .seccion-cabecera / .titulo-modulo está en dashboard.css) */
 
 .boton-primario {
   background: var(--green);

@@ -96,7 +96,7 @@
 
   const metrics = [
     { label: "Hospitalizaciones", target: 833586 },
-    { label: "Estancia promedio", target: 4.8, suffix: " días", decimals: 1 },
+    { label: "Estancia promedio", target: 6.5, suffix: " días", decimals: 1 },
   ];
 
   const application = window.ReactDOM.createRoot(root);

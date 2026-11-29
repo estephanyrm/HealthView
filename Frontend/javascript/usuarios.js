@@ -255,7 +255,10 @@ async function cerrarSesion() {
 document.addEventListener("DOMContentLoaded", () => {
   const u = HVAuth.usuario();
   const etiqueta = document.getElementById("nombre-usuario-sesion");
-  if (u && etiqueta) etiqueta.textContent = `${u.nombre} · ${u.rol}`;
+  if (u && etiqueta) {
+    etiqueta.textContent = `${u.nombre} · `;
+    etiqueta.insertAdjacentHTML("beforeend", window.HVRoles ? HVRoles.html(u.rol) : u.rol);
+  }
   cargarUsuarios();
   document.getElementById("filtro-usuarios")?.addEventListener("input", renderizarTabla);
   document.getElementById("filtro-rol-usuarios")?.addEventListener("change", renderizarTabla);
