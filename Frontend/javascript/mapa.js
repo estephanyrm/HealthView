@@ -66,6 +66,8 @@ async function pedir(ruta) {
 // ───────── Datos ─────────
 async function cargar() {
   $("aviso-error").hidden = true;
+  const cargando = $("mapa-cargando");
+  if (cargando) cargando.hidden = false;
   estado.cache = {};
   try {
     estado.datos = await pedir(`/mapa?anio=${estado.anio}`);
@@ -79,6 +81,8 @@ async function cargar() {
     console.error(e);
     // pedir() ya convierte los fallos de red en un mensaje claro; aquí no se disfrazan otros errores
     HVNotificar.error(e.message, { reintentar: cargar });
+  } finally {
+    if (cargando) cargando.hidden = true;
   }
 }
 

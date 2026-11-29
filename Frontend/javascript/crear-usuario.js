@@ -10,7 +10,8 @@ document.addEventListener("DOMContentLoaded", () => {
   const usuarioActual = HVAuth.usuario();
   const nombreSesion = document.getElementById("nombre-usuario-sesion");
   if (nombreSesion && usuarioActual) {
-    nombreSesion.textContent = `${usuarioActual.nombre} · ${usuarioActual.rol}`;
+    nombreSesion.textContent = `${usuarioActual.nombre} · `;
+    nombreSesion.insertAdjacentHTML("beforeend", window.HVRoles ? HVRoles.html(usuarioActual.rol) : usuarioActual.rol);
   }
   document.getElementById("btn-salir")?.addEventListener("click", () => {
     HVAuth.cerrarSesion();

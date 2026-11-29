@@ -13,10 +13,8 @@ HealthView convierte los registros de hospitalización en información útil par
 5. [Arquitectura y tecnologías](#arquitectura-y-tecnologías)
 6. [Estructura del repositorio](#estructura-del-repositorio)
 7. [Cómo ejecutar el proyecto](#cómo-ejecutar-el-proyecto)
-8. [Guía de archivos](#guía-de-archivos)
-9. [API: endpoints disponibles](#api-endpoints-disponibles)
-10. [Modelo entidad-relación](#modelo-entidad-relación)
-11. [Equipo](#equipo)
+8. [Modelo entidad-relación](#modelo-entidad-relación)
+9. [Equipo](#equipo)
 
 ---
 
