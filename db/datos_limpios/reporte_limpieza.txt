@@ -1,0 +1,25 @@
+=== REPORTE DE LIMPIEZA ===
+Registros leídos: 839,738 | columnas: 24
+Celdas con basura tipo \"\" encontradas: 2,422,695 (se convierten en NULL)
+Registros sin municipio válido (quedan NULL): 707
+Números de factura inválidos (<=2 caracteres, quedan NULL): 2,889
+Duplicados EXACTOS eliminados: 1,194
+Duplicados casi exactos eliminados (solo cambia la edad): 4,958
+Registros con fechas inválidas o egreso < ingreso (eliminados): 0
+Horas de ingreso inválidas (quedan NULL): 253
+Estancias > 365 días (se conservan, revisar): 19 | máx: 725 días
+
+Archivos generados:
+Códigos de diagnóstico distintos: 8,361 (con formato no-CIE10: 0)
+  -> departamento.csv: 33 filas
+  -> municipio.csv: 714 filas
+  -> eps.csv: 289 filas
+  -> prestador.csv: 71 filas
+  -> diagnostico.csv: 8,361 filas
+  -> hospitalizacion.csv: 833,586 filas
+  -> hospitalizacion_diagnostico.csv: 608,624 filas
+
+=== RESUMEN FINAL (comparar con las validaciones en MySQL) ===
+hospitalizacion: 833,586 | años: ['2019', '2020', '2021', '2022']
+prestadores: 71 | EPS/EAPB: 289 | municipios: 714 | departamentos: 33
+Fallecidos (estado_salida=2): 35,894
